@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="tela_main_controller.ClienteController"
+            prefWidth="600" prefHeight="750"
+            style="-fx-background-color: #ffebee;">
+
+    <VBox spacing="20" alignment="TOP_CENTER" 
+          AnchorPane.topAnchor="20" AnchorPane.leftAnchor="20" 
+          AnchorPane.rightAnchor="20" AnchorPane.bottomAnchor="20">
+        
+        <Label text="Cadastro de Cliente - Salão de Beleza"
+               style="-fx-font-size: 20px; -fx-font-weight: bold; -fx-text-fill: #880e4f;"/>
+        
+        <GridPane hgap="15" vgap="15" style="-fx-background-color: #fce4ec; -fx-padding: 20; -fx-background-radius: 10;">
+            <columnConstraints>
+                <ColumnConstraints prefWidth="150" halignment="RIGHT"/>
+                <ColumnConstraints prefWidth="300" halignment="LEFT"/>
+            </columnConstraints>
+            
+            <!-- Linha 0: Nome -->
+            <Label text="Nome Completo:" GridPane.columnIndex="0" GridPane.rowIndex="0"
+                   style="-fx-text-fill: #880e4f; -fx-font-weight: bold;"/>
+            <TextField fx:id="txtNome" GridPane.columnIndex="1" GridPane.rowIndex="0"
+                      style="-fx-background-radius: 5;"/>
+            
+            <!-- Linha 1: Email -->
+            <Label text="Email:" GridPane.columnIndex="0" GridPane.rowIndex="1"
+                   style="-fx-text-fill: #880e4f; -fx-font-weight: bold;"/>
+            <TextField fx:id="txtEmail" GridPane.columnIndex="1" GridPane.rowIndex="1"
+                      style="-fx-background-radius: 5;"/>
+            
+            <!-- Linha 2: Senha -->
+            <Label text="Senha:" GridPane.columnIndex="0" GridPane.rowIndex="2"
+                   style="-fx-text-fill: #880e4f; -fx-font-weight: bold;"/>
+            <PasswordField fx:id="txtSenha" GridPane.columnIndex="1" GridPane.rowIndex="2"
+                          style="-fx-background-radius: 5;"/>
+            
+            <!-- Linha 3: Confirmar Senha -->
+            <Label text="Confirmar Senha:" GridPane.columnIndex="0" GridPane.rowIndex="3"
+                   style="-fx-text-fill: #880e4f; -fx-font-weight: bold;"/>
+            <PasswordField fx:id="txtConfirmarSenha" GridPane.columnIndex="1" GridPane.rowIndex="3"
+                          style="-fx-background-radius: 5;"/>
+            
+            <!-- Linha 4: Telefone -->
+            <Label text="Telefone:" GridPane.columnIndex="0" GridPane.rowIndex="4"
+                   style="-fx-text-fill: #880e4f; -fx-font-weight: bold;"/>
+            <TextField fx:id="txtTelefone" GridPane.columnIndex="1" GridPane.rowIndex="4"
+                      style="-fx-background-radius: 5;"/>
+            
+            <!-- Linha 5: Data Nascimento -->
+            <Label text="Data de Nascimento:" GridPane.columnIndex="0" GridPane.rowIndex="5"
+                   style="-fx-text-fill: #880e4f; -fx-font-weight: bold;"/>
+            <DatePicker fx:id="dataNascimento" GridPane.columnIndex="1" GridPane.rowIndex="5"
+                       style="-fx-background-radius: 5;"/>
+            
+            <!-- Linha 6: Tipo de Cabelo -->
+            <Label text="Tipo de Cabelo:" GridPane.columnIndex="0" GridPane.rowIndex="6"
+                   style="-fx-text-fill: #880e4f; -fx-font-weight: bold;"/>
+            <ComboBox fx:id="comboTipoCabelo" GridPane.columnIndex="1" GridPane.rowIndex="6"
+                     style="-fx-background-radius: 5;"/>
+            
+            <!-- Linha 7: Cor do Cabelo -->
+            <Label text="Cor do Cabelo:" GridPane.columnIndex="0" GridPane.rowIndex="7"
+                   style="-fx-text-fill: #880e4f; -fx-font-weight: bold;"/>
+            <ComboBox fx:id="comboCorCabelo" GridPane.columnIndex="1" GridPane.rowIndex="7"
+                     style="-fx-background-radius: 5;"/>
+            
+            <!-- Linha 8: Observações -->
+            <Label text="Observações:" GridPane.columnIndex="0" GridPane.rowIndex="8"
+                   style="-fx-text-fill: #880e4f; -fx-font-weight: bold;"/>
+            <TextArea fx:id="txtObservacoes" prefRowCount="3" GridPane.columnIndex="1" GridPane.rowIndex="8"
+                     style="-fx-background-radius: 5;"/>
+        </GridPane>
+
+        <!-- Seção de cadastro com redes sociais -->
+        <VBox spacing="10" alignment="CENTER">
+            <Label text="Ou cadastre-se com:" 
+                   style="-fx-text-fill: #880e4f; -fx-font-weight: bold;"/>
+            
+            <HBox spacing="15" alignment="CENTER">
+                <!-- Botão Google -->
+                <Button onAction="#cadastrarComGoogle" 
+                       style="-fx-background-color: #ffffff; -fx-background-radius: 20; -fx-padding: 10;">
+                    <graphic>
+                        <ImageView fitWidth="20" fitHeight="20" preserveRatio="true">
+                            <Image url="https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Google_%22G%22_Logo.svg/512px-Google_%22G%22_Logo.svg.png" />
+                        </ImageView>
+                    </graphic>
+                    <style>-fx-text-fill: #757575; -fx-font-weight: bold;</style>
+                </Button>
+                
+                <!-- Botão Facebook -->
+                <Button onAction="#cadastrarComFacebook" 
+                       style="-fx-background-color: #1877f2; -fx-background-radius: 20; -fx-padding: 10;">
+                    <graphic>
+                        <ImageView fitWidth="20" fitHeight="20" preserveRatio="true">
+                            <Image url="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Facebook_f_logo_%282019%29.svg/1024px-Facebook_f_logo_%282019%29.svg.png" />
+                        </ImageView>
+                    </graphic>
+                    <style>-fx-text-fill: white; -fx-font-weight: bold;</style>
+                </Button>
+                
+                <!-- Botão Instagram -->
+                <Button onAction="#cadastrarComInstagram" 
+                       style="-fx-background-color: linear-gradient(to right, #833ab4, #fd1d1d, #fcb045); -fx-background-radius: 20; -fx-padding: 10;">
+                    <graphic>
+                        <ImageView fitWidth="20" fitHeight="20" preserveRatio="true">
+                            <Image url="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Instagram_icon.png/1024px-Instagram_icon.png" />
+                        </ImageView>
+                    </graphic>
+                    <style>-fx-text-fill: white; -fx-font-weight: bold;</style>
+                </Button>
+            </HBox>
+        </VBox>
+        
+        <!-- Botões principais -->
+        <HBox spacing="20" alignment="CENTER">
+            <Button text="Cadastrar" onAction="#cadastrarCliente" 
+                    style="-fx-background-color: #ec407a; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 10; -fx-padding: 10 20;"/>
+            <Button text="Limpar" onAction="#limparCampos"
+                    style="-fx-background-color: #f48fb1; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 10; -fx-padding: 10 20;"/>
+        </HBox>
+        
+        <Label text="* Campos obrigatórios" 
+               style="-fx-text-fill: #880e4f; -fx-font-style: italic;"/>
+    </VBox>
+</AnchorPane>

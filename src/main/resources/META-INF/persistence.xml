@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<persistence version="3.0" xmlns="https://jakarta.ee/xml/ns/persistence"
+             xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+             xsi:schemaLocation="https://jakarta.ee/xml/ns/persistence https://jakarta.ee/xml/ns/persistence/persistence_3_0.xsd">
+
+    <persistence-unit name="Mel_Di_Fiori" transaction-type="RESOURCE_LOCAL">
+        <provider>org.hibernate.jpa.HibernatePersistenceProvider</provider>
+
+        <!-- ✅ ADICIONE TODAS AS SUAS CLASSES AQUI -->
+        <class>model.Cliente</class>        <!-- Classe de cliente do salão -->
+    
+
+        <properties>
+            <!-- ✅ DRIVER DO POSTGRESQL -->
+            <property name="jakarta.persistence.jdbc.driver" value="org.postgresql.Driver"/>
+            
+            <!-- 🔥 URL COMPLETA DO SEU NEON -->
+            <property name="jakarta.persistence.jdbc.url" 
+                      value="jdbc:postgresql://ep-polished-wind-acyxwuys-pooler.sa-east-1.aws.neon.tech/neondb?sslmode=require"/>
+            
+            <!-- 🔥 SEU USUÁRIO NEON -->
+            <property name="jakarta.persistence.jdbc.user" value="neondb_owner"/>
+            
+            <!-- 🔥🔥🔥 SUA SENHA NEON (CONFIDENCIAL) 🔥🔥🔥 -->
+            <property name="jakarta.persistence.jdbc.password" value="npg_Tm3EVQtO8vze"/>
+
+            <!-- ✅ CONFIGURAÇÕES HIBERNATE -->
+            <property name="hibernate.dialect" value="org.hibernate.dialect.PostgreSQLDialect"/>
+            <property name="hibernate.hbm2ddl.auto" value="update"/>
+            <property name="hibernate.show_sql" value="true"/>
+            <property name="hibernate.format_sql" value="true"/>
+            
+            <!-- ⚡ CONFIGURAÇÕES ADICIONAIS PARA PERFORMANCE -->
+            <property name="hibernate.connection.pool_size" value="10"/>
+            <property name="hibernate.connection.autocommit" value="false"/>
+            <property name="hibernate.jdbc.batch_size" value="20"/>
+            <property name="hibernate.order_inserts" value="true"/>
+            <property name="hibernate.order_updates" value="true"/>
+            
+            <!-- 🌐 CONFIGURAÇÕES PARA NEON (IMPORTANTE) -->
+            <property name="hibernate.connection.provider_disables_autocommit" value="true"/>
+        </properties>
+    </persistence-unit>
+</persistence>

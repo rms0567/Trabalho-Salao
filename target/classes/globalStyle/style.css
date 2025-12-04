@@ -1,0 +1,188 @@
+/* ======================================== TEMA ROSA CHIQUE ======================================================================== */
+.root {
+    -fx-font-family: "Segoe UI", sans-serif;
+    -fx-background-color: #ffd0ea;
+}
+
+.area-padrao {
+    -fx-background-color: linear-gradient(to bottom, hwb(328 75% 9%), #e4bad0);
+    -fx-border-color: #f9a8d4;
+    -fx-border-width: 0 1 0 0;
+    -fx-effect: dropshadow(three-pass-box, rgba(244, 114, 182, 0.1), 10, 0, 0, 0);
+}
+
+.button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #831843;
+    -fx-font-size: 14px;
+    -fx-font-weight: 600;
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 15 20 15 20;
+    -fx-cursor: hand;
+    -fx-graphic-text-gap: 15px;
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-border-width: 0;
+}
+
+.button:hover {
+    -fx-background-color: rgba(244, 114, 182, 0.15);
+    -fx-text-fill: #be185d;
+}
+
+.button .font-Icon {
+    -fx-fill: #be185d;
+    -fx-icon-size: 16px;
+}
+
+.button:hover .font-Icon {
+    -fx-fill: #be185d;
+}
+
+.cabecalho {
+    -fx-background-color: #ffc4e4;
+    -fx-border-color: #fbcfe8;
+    -fx-border-width: 0 0 1 0;
+}
+
+.titulo-principal {
+    -fx-text-fill: #be185d;
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+}
+
+.relogio-label {
+    -fx-text-fill: #9d174d;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+
+.estacao-label {
+    -fx-text-fill: #db2777;
+    -fx-font-size: 12px;
+    -fx-font-style: italic;
+}
+
+.nome-usuario {
+    -fx-text-fill: #831843;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+
+.botao-pesquisa {
+    -fx-background-color: transparent;
+    -fx-background-radius: 20;
+}
+
+.botao-pesquisa:hover {
+    -fx-background-color: rgba(244, 114, 182, 0.15);
+}
+
+/* ======================================== CARDS ROSA CHIQUE ======================================================================== */
+.card-dashboard {
+    -fx-background-color: rgb(255, 176, 220);
+    -fx-background-radius: 15;
+    -fx-border-radius: 15;
+    -fx-effect: dropshadow(three-pass-box, rgba(122, 4, 65, 0.15), 10, 0, 0, 3);
+    -fx-padding: 25;
+    -fx-border-color: #e793c3;
+    -fx-border-width: 2;
+}
+
+.card-dashboard:hover {
+    -fx-effect: dropshadow(three-pass-box, rgba(244, 114, 182, 0.25), 15, 0, 0, 5);
+    -fx-translate-y: -2;
+}
+
+.card-stats {
+    -fx-background-color: linear-gradient(135deg, #ffc2e5, #fbcfe8);
+    -fx-background-radius: 15;
+    -fx-border-radius: 15;
+    -fx-effect: dropshadow(three-pass-box, rgba(244, 114, 182, 0.2), 10, 0, 0, 3);
+    -fx-padding: 25;
+    -fx-border-color: #f9a8d4;
+    -fx-border-width: 1;
+}
+
+/* ======================================== BOTÕES ======================================================================== */
+.button02 {
+    -fx-background-color: #ec4899;
+    -fx-text-fill: white;
+    -fx-font-weight: 600;
+    -fx-background-radius: 8;
+    -fx-padding: 10 20;
+    -fx-cursor: hand;
+}
+
+.button02:hover {
+    -fx-background-color: #db2777;
+    -fx-effect: dropshadow(three-pass-box, rgba(236, 72, 153, 0.3), 5, 0, 0, 2);
+}
+
+/* ======================================== TABELAS ======================================================================== */
+.table-view {
+    -fx-background-color: white;
+    -fx-border-color: #fbcfe8;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+}
+
+.table-view .column-header {
+    -fx-background-color: #fce7f3;
+    -fx-text-fill: #be185d;
+    -fx-font-weight: bold;
+}
+
+.table-view .table-row-cell:even {
+    -fx-background-color: #fdf2f8;
+}
+
+.table-view .table-row-cell:odd {
+    -fx-background-color: white;
+}
+
+.table-view .table-row-cell:selected {
+    -fx-background-color: #fbcfe8;
+    -fx-text-fill: #831843;
+}
+
+.image-view {
+    -fx-effect: dropshadow(gaussian, rgba(236, 72, 153, 0.2), 10, 0, 0, 3);
+}
+
+/* ======================================== FORMULÁRIOS ======================================================================== */
+.titulo-secao {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #be185d;
+}
+
+.label-campo {
+    -fx-font-size: 14px;
+    -fx-font-weight: 600;
+    -fx-text-fill: #831843;
+}
+
+.button-formulario {
+    -fx-background-color: #ec4899;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8;
+    -fx-padding: 12 25;
+}
+
+.button-formulario:hover {
+    -fx-background-color: #db2777;
+}
+
+.button-formulario-secundario {
+    -fx-background-color: #fce7f3;
+    -fx-text-fill: #831843;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8;
+    -fx-padding: 12 25;
+}
+
+.button-formulario-secundario:hover {
+    -fx-background-color: #fbcfe8;
+}

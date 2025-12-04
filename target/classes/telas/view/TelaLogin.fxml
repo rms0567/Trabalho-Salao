@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.image.Image?>
+
+<AnchorPane prefHeight="800.0" prefWidth="800.0" 
+            xmlns="http://javafx.com/javafx/21" 
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="tela_main_controller.LoginController"
+            style="-fx-background-color: #fdf2f8;">
+    
+    <VBox alignment="CENTER" spacing="20.0" 
+          AnchorPane.topAnchor="20.0" AnchorPane.bottomAnchor="20.0"
+          AnchorPane.leftAnchor="20.0" AnchorPane.rightAnchor="20.0">
+        
+        <!-- Logo -->
+        <ImageView fitHeight="200" fitWidth="200" preserveRatio="true">
+            <image>
+                <Image url="@/imagens/Beleza-removebg-preview.png"/>
+            </image>
+        </ImageView>
+        
+        <Label text="Salão Beleza Única" 
+               style="-fx-font-size: 24px; -fx-font-weight: bold; -fx-text-fill: #be185d;"/>
+        
+        <Label text="Acesso ao Sistema" 
+               style="-fx-font-size: 16px; -fx-text-fill: #831843;"/>
+        
+        <!-- Formulário de Login -->
+        <VBox spacing="15" alignment="CENTER" style="-fx-padding: 20;">
+            <TextField fx:id="txtUsuario" promptText="Usuário ou E-mail" 
+                      style="-fx-background-radius: 8; -fx-border-radius: 8; -fx-padding: 10;"
+                      maxWidth="300"/>
+            
+            <PasswordField fx:id="txtSenha" promptText="Senha" 
+                          style="-fx-background-radius: 8; -fx-border-radius: 8; -fx-padding: 10;"
+                          maxWidth="300"/>
+            
+            <HBox spacing="10" alignment="CENTER_LEFT">
+                <CheckBox text="Lembrar-me" 
+                         style="-fx-text-fill: #831843;"/>
+                <Region HBox.hgrow="ALWAYS"/>
+                <Button text="Esqueci a senha" 
+                       style="-fx-background-color: transparent; -fx-text-fill: #ec4899; -fx-underline: true;"/>
+            </HBox>
+            
+            <Button text="ENTRAR" onAction="#handleLogin" 
+                   style="-fx-background-color: #ec4899; -fx-text-fill: white; -fx-font-weight: bold; -fx-background-radius: 8; -fx-padding: 12 30;"
+                   maxWidth="300"/>
+            
+            <Label fx:id="lblMensagem" text="" 
+                   style="-fx-text-fill: #dc2626; -fx-font-size: 12px;"/>
+        </VBox>
+        
+        <!-- Link para cadastro -->
+        <VBox spacing="10" alignment="CENTER">
+            <Separator prefWidth="200"/>
+            <Label text="Não tem uma conta?" 
+                   style="-fx-text-fill: #831843;"/>
+            <Button text="Cadastre-se aqui" 
+                   onAction="#abrirCadastroCliente"
+                   style="-fx-background-color: transparent; -fx-text-fill: #ec4899; -fx-font-weight: bold; -fx-underline: true;"/>
+        </VBox>
+    </VBox>
+</AnchorPane>
